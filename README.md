@@ -91,7 +91,7 @@ A curated collection of practical AI, Machine Learning, Deep Learning, Computer 
 
 **Bachelor of Computer Applications (BCA)**  
 Maharana Pratap Group of Institutions  
-*2023 – 2026*
+*2026 - PRESENT*
 
 ---
 
